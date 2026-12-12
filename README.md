@@ -18,7 +18,7 @@ The development server accepts Vite CLI arguments, for example `npm run dev -- -
 ## Before going live
 
 1. **Giving.** Inquiries go by email until payment arrangements are confirmed.
-2. **Tax status.** Keep the "not tax-deductible in the US" wording until a fiscal sponsor or US 501(c)(3) is in place.
+2. **Tax status.** This draft assumes IRS recognition. Before publishing, confirm the US entity’s name and effective date against its IRS determination letter and verify that donations go to that entity.
 3. **Centre budget.** The centre campaign has no dollar figures by choice; add them when a budget is approved.
 4. **Domain.** Candidates (nothing registered): ndemaleckahfoundation-us.org, ndemaleckahusa.org, ndemaleckahfoundationusa.org.
 5. **Photos.** Source photos are 600 px wide; higher-resolution originals will look sharper in the large hero images.
