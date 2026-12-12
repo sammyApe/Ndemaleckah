@@ -125,6 +125,7 @@ section { padding-block: 68px; }
 .hero .btn-line:hover { border-color: var(--gold); background: rgb(255 255 255 / .08); }
 .hero figure { position: relative; margin: 0; }
 .hero figure > img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius-md); box-shadow: var(--shadow-md); }
+.hero figure > img[src="img/pair.jpg"] { object-position: center 12%; }
 .hero figure > figcaption { margin-top: 12px; color: #EDF4EF; }
 .hero-trust { display: flex; align-items: center; gap: 10px; margin-top: 26px; color: #EDF4EF; font-size: .88rem; font-weight: 600; }
 .hero-trust svg { width: 19px; height: 19px; color: var(--gold); flex: 0 0 auto; }
