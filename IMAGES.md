@@ -16,3 +16,7 @@ Publication permission requires confirmation for all entries. Crops use the same
 - temwep.html · img/measure.jpg · Fabric being measured on a table · Measure and prepare the cloth · centred
 - temwep.html · img/hands.jpg · Hands guiding fabric under the needle · Guide fabric through the machine · centred
 - temwep.html · img/iron.jpg · Fabric being pressed with a charcoal iron · Press the finished seams · centred
+
+- our-work.html · img/portrait.jpg · TeMWEP practical sewing · top aligned
+- our-work.html · img/outreach-collage.jpg · Talensi District photo report · full frame, separate text summary and original image link. Confirm permissions before publication, especially for children. Replace with approved individual originals when available.
+- our-work.html · img/fold.jpg · Folding a garment after sewing · centred

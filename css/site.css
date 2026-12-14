@@ -1535,3 +1535,17 @@ figcaption {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+
+.page-our-work .hero figure > img {
+  aspect-ratio: 3 / 2;
+  object-position: center top;
+}
+.split > .field-report > img {
+  aspect-ratio: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 0;
+}
+.page-our-work #delivery {
+  border-top: 1px solid var(--line);
+}
