@@ -2,10 +2,11 @@
   "name": "ndemaleckah-foundation-website",
   "version": "1.0.0",
   "private": true,
-  "description": "Static website for Ndemaleckah Foundation USA supporters",
+  "description": "Static website for Ndemaleckah Foundation in northern Ghana",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "python3 build.py"
+    "build": "python3 build.py",
+    "test": "npm run build && python3 tests/check_site.py && node --check js/site.js"
   },
   "devDependencies": {
     "vite": "^7.2.2"
