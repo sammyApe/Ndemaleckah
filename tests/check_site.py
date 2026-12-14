@@ -51,5 +51,8 @@ for name, page in pages.items():
         assert (dist / target).is_file() and (ROOT / target).is_file(), (name, url)
         if parts.fragment:
             assert parts.fragment in pages[target].ids, (name, url)
-assert (dist / "foundation-profile.txt").read_bytes() == (ROOT / "foundation-profile.txt").read_bytes()
+for resource in ("foundation-profile.txt", "temwep-update.txt"):
+    assert (dist / resource).read_bytes() == (ROOT / resource).read_bytes()
+assert "about.html#mission-and-objectives" in pages["index.html"].urls
+assert "temwep-update.txt" in pages["impact.html"].urls
 print(f"Verified {len(pages)} pages and all local links, assets, headings and metadata.")

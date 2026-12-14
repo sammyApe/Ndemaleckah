@@ -1439,3 +1439,99 @@ figcaption {
     padding-inline: 4px;
   }
 }
+
+/* About and programme status */
+.about-intro h1 span {
+  color: var(--gold);
+}
+.purpose,
+.objectives-list {
+  display: grid;
+  gap: 2rem;
+}
+.purpose article + article {
+  border-top: 1px solid var(--line);
+  padding-top: 2rem;
+}
+.purpose svg {
+  display: block;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 16px;
+  stroke: var(--gold-650);
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.purpose p {
+  margin-top: 14px;
+  max-width: 52ch;
+  color: var(--muted);
+}
+.purpose h2 + p {
+  font-size: clamp(1.15rem, 1.6vw, 1.35rem);
+  line-height: 1.5;
+  color: var(--forest-850);
+}
+.objectives-list {
+  margin-block: 30px;
+  gap: 1.75rem 3rem;
+}
+.objectives-list article {
+  padding-left: 20px;
+  border-left: 3px solid var(--gold);
+}
+.objectives-list p {
+  margin-top: 8px;
+}
+.founder-role {
+  color: var(--gold-650);
+  font-weight: 700;
+  margin: 10px 0 20px;
+}
+.leadership-heading {
+  margin: 32px 0 18px;
+}
+.page-about .people {
+  grid-template-columns: 1fr;
+}
+.project-status {
+  display: inline-block;
+  padding: 5px 11px;
+  background: var(--sage-100);
+  color: var(--forest-850);
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  margin-right: 6px;
+}
+.project-status.planned {
+  background: var(--gold-100);
+  color: var(--gold-650);
+  border-color: var(--gold);
+}
+@media (min-width: 700px) {
+  .purpose,
+  .objectives-list,
+  .page-about .people {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .purpose {
+    gap: 0;
+    --gutter: clamp(24px, 4vw, 64px);
+  }
+  .purpose article:first-child {
+    padding-right: var(--gutter);
+  }
+  .purpose article + article {
+    border-top: 0;
+    padding-top: 0;
+    border-left: 1px solid var(--line);
+    padding-left: var(--gutter);
+  }
+}
+@media (min-width: 1100px) {
+  .page-about .people {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

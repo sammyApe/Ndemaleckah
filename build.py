@@ -11,6 +11,7 @@ import shutil
 
 ROOT = Path(__file__).parent
 DIST = ROOT / "dist"
+DOWNLOADS = ("foundation-profile.txt", "temwep-update.txt")
 NAV = [('index.html', 'Home'), ('about.html', 'About us'), ('our-work.html', 'Our work'), ('projects.html', 'Projects'), ('impact.html', 'Impact &amp; resources'), ('partners.html', 'Partner with us'), ('contact.html', 'Contact')]
 PAGES = {
     "index.html": ("Ndemaleckah Foundation", "Meet the women-led Ndemaleckah Foundation and explore education, livelihoods, health and community initiatives in northern Ghana."),
@@ -118,7 +119,7 @@ def build():
         print("built", page)
 
     asset_files = [path for directory in ("css", "img", "js") for path in (ROOT / directory).rglob("*")]
-    sources = [ROOT / "foundation-profile.txt", *asset_files, *(ROOT / page for page in PAGES)]
+    sources = asset_files + [ROOT / name for name in (*PAGES, *DOWNLOADS)]
     symlinks = [path for path in sources if path.is_symlink()]
     if symlinks:
         raise RuntimeError(f"Refusing to publish symlinked assets: {symlinks}")
@@ -137,7 +138,8 @@ def build():
     (DIST / "img").mkdir()
     for image in sorted(used_images):
         shutil.copy2(ROOT / image, DIST / image)
-    shutil.copy2(ROOT / "foundation-profile.txt", DIST)
+    for name in DOWNLOADS:
+        shutil.copy2(ROOT / name, DIST)
     print(f"built {DIST.relative_to(ROOT)}/ with {len(PAGES)} pages and {len(used_images)} images")
 
 
