@@ -8,7 +8,7 @@ Home introduces the organisation. About covers governance and mission. Our work 
 
 ## December 2026 revision
 
-Removed USA branding and unverified tax claims. Separated equipment receipt from use and outcomes. Omitted disputed capacity and recipient figures. Replaced the outreach poster with text. Used the profile contact details provisionally. Stylesheet URLs now track CSS content.
+Removed USA branding and unverified tax claims. Separated equipment receipt from use and outcomes. Omitted disputed capacity and recipient figures. Replaced the outreach poster with text. Used the profile contact details provisionally. Stylesheet URLs now track CSS content. Second pass: photos shown uncropped with captions below, header giving button styled, gold label text darkened for contrast, focus areas labelled by status, outreach poster replaced by page text, TeMWEP page given an at-a-glance summary and dated updates. HTML comments marked TODO list facts the Foundation must confirm.
 
 ## Before publication
 

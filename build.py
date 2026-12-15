@@ -14,16 +14,30 @@ DIST = ROOT / "dist"
 DOWNLOADS = ("foundation-profile.txt", "temwep-update.txt")
 NAV = [('index.html', 'Home'), ('about.html', 'About us'), ('our-work.html', 'Our work'), ('projects.html', 'Projects'), ('impact.html', 'Impact &amp; resources'), ('partners.html', 'Partner with us'), ('contact.html', 'Contact')]
 PAGES = {
-    "index.html": ("Ndemaleckah Foundation", "Meet the women-led Ndemaleckah Foundation and explore education, livelihoods, health and community initiatives in northern Ghana."),
-    "about.html": ("About us | Ndemaleckah Foundation", "Meet founder Ayariga Gloria Ndepoka and the leadership team. Learn about our mission, values and roots in Bolgatanga."),
-    "our-work.html": ("Our work | Ndemaleckah Foundation", "Explore six priorities in northern Ghana, from vocational skills and health to leadership, local tourism and climate action."),
-    "projects.html": ("Projects | Ndemaleckah Foundation", "Follow TeMWEP, community outreach in Talensi District, tourism initiatives and the proposed Pusu Namogo training centre."),
-    "impact.html": ("Impact &amp; resources | Ndemaleckah Foundation", "Review the sewing machine delivery, programme targets, Ghana registration details and the Foundation profile."),
-    "partners.html": ("Partner with us | Ndemaleckah Foundation", "Discuss joint implementation, technical training, research, funding and market access with Ndemaleckah Foundation."),
-    "contact.html": ("Contact | Ndemaleckah Foundation", "Contact the Foundation in Bolgatanga about programmes, donations, partnerships, records and concerns."),
-    "donate.html": ("Support our work | Ndemaleckah Foundation", "Ask about supporting education, health and livelihoods in northern Ghana with funding, materials or time."),
-    "temwep.html": ("TeMWEP | Ndemaleckah Foundation", "See how the Teenage Mothers and Wives Empowerment Programme connects garment making with financial literacy and mentoring."),
-    "centre.html": ("Proposed training centre | Ndemaleckah Foundation", "Explore the proposal for a permanent vocational training centre with childcare in Pusu Namogo, Talensi District."),
+    "index.html": ("Ndemaleckah Foundation | Opportunity in northern Ghana", "Practical education, livelihoods, health and community initiatives led with communities in northern Ghana."),
+    "about.html": ("About us | Ndemaleckah Foundation", "Understand our mission, meet founder Ayariga Gloria Ndepoka and see who guides the women-led Foundation in Bolgatanga."),
+    "our-work.html": ("Our work | Ndemaleckah Foundation", "See how six connected priorities turn local needs into education, livelihoods, health and community activities."),
+    "projects.html": ("Projects | Ndemaleckah Foundation", "Find current activities, work in development and future plans, with a clear status and next step for each project."),
+    "impact.html": ("Impact &amp; resources | Ndemaleckah Foundation", "Review verified equipment delivery, distinguish programme targets from outcomes and download Foundation records."),
+    "partners.html": ("Partner with us | Ndemaleckah Foundation", "Choose a way to contribute and understand how a partnership moves from first conversation to shared review."),
+    "contact.html": ("Contact | Ndemaleckah Foundation", "Choose the right contact route for giving, partnerships, programme questions, records or a safeguarding concern."),
+    "donate.html": ("Support our work | Ndemaleckah Foundation", "Explore funding, materials and volunteering, then contact the Foundation to agree safe, documented arrangements."),
+    "temwep.html": ("TeMWEP | Ndemaleckah Foundation", "Follow the TeMWEP learning journey from practical garment-making skills to business mentoring and livelihood support."),
+    "centre.html": ("Proposed training centre | Ndemaleckah Foundation", "Understand the Pusu Namogo training centre proposal, what is still planned and how infrastructure partners can help."),
+}
+
+# A shared closing block makes the next action explicit on every route.
+NEXT = {
+    "index.html": ("Keep exploring", "See the work behind the mission.", "Browse current activities, developing ideas and the proposed training centre.", "Explore projects", "projects.html", "Partner with us", "partners.html"),
+    "about.html": ("From purpose to practice", "See how our mission becomes action.", "Explore the six focus areas and the way local priorities shape each activity.", "Explore our work", "our-work.html", "View projects", "projects.html"),
+    "our-work.html": ("Continue the journey", "Find the right project to explore.", "See what is active, what is in development and what is still a proposal.", "View all projects", "projects.html", "Review our progress", "impact.html"),
+    "projects.html": ("Evidence and accountability", "See what we can report today.", "Review the equipment update, programme targets, resources and remaining measurement gaps.", "Review impact & resources", "impact.html", "Discuss a project", "partners.html"),
+    "impact.html": ("Request information", "Need a specific record?", "Tell us which activity, reporting period or organisational document you would like to discuss.", "Ask about records", "contact.html#partners", "Meet the leadership", "about.html#values-and-governance"),
+    "partners.html": ("Start a conversation", "Bring the first idea. We can shape the rest together.", "Include your organisation, preferred location, timing and the contribution you have in mind.", "Discuss a partnership", "contact.html#partners", "Explore individual support", "donate.html"),
+    "contact.html": ("Direct contact", "Prefer to start with a simple message?", "Use email for programme, partnership and records enquiries, or WhatsApp for a general introduction.", "Email the Foundation", "mailto:ayarigagloria25@gmail.com", "Open WhatsApp", "https://wa.me/233546006604"),
+    "donate.html": ("Giving enquiries", "Talk to us before sending funds or materials.", "We will discuss the programme, available arrangements and the documentation you need. Never email payment details.", "Ask about giving", "mailto:ayarigagloria25@gmail.com?subject=Giving%20enquiry", "Explore partnerships", "partners.html"),
+    "temwep.html": ("Support the learning journey", "Help keep practical training moving.", "Offers of servicing, fabric, cutting tools and experienced instruction are welcome alongside funding enquiries.", "Support TeMWEP", "contact.html#giving", "See reported progress", "impact.html"),
+    "centre.html": ("Build the next step", "Help turn a concept into a responsible plan.", "Talk to us about design review, cost planning, accessibility, construction or long-term operations.", "Discuss infrastructure support", "contact.html#partners", "Explore all projects", "projects.html"),
 }
 
 HEAD = """<!DOCTYPE html>
@@ -48,7 +62,7 @@ HEAD = """<!DOCTYPE html>
 </head>
 <body class="{body_class}">
 <a class="skip-link" href="#main-content">Skip to main content</a>
-<div class="topbar"><div class="wrap"><span>Bolgatanga, Ghana &middot; Upper East Region</span><a href="mailto:ayarigagloria25@gmail.com">ayarigagloria25@gmail.com</a></div></div>
+<aside class="topbar" aria-label="Location and email"><div class="wrap"><span>Bolgatanga, Ghana &middot; Upper East Region</span><a href="mailto:ayarigagloria25@gmail.com">ayarigagloria25@gmail.com</a></div></aside>
 <header class="site-head">
   <div class="wrap">
     <a class="logo" href="index.html" aria-label="Ndemaleckah Foundation, home"><img src="img/logo.png" alt="Ndemaleckah Foundation" width="461" height="179"></a>
@@ -59,7 +73,7 @@ HEAD = """<!DOCTYPE html>
     </button>
     <nav class="nav" id="nav" aria-label="Main navigation">
 {nav}
-      <a class="btn btn-red" href="donate.html"{donate_current}>Support our work</a>
+      <a class="btn btn-gold" href="donate.html"{donate_current}>Support our work</a>
     </nav>
   </div>
 </header>
@@ -114,7 +128,22 @@ def build():
             version=version, title=title, desc=escape(desc), nav=nav,
             donate_current=donate_current, body_class=body_class,
         )
-        html = header + render_body(page) + FOOT
+        kicker, title, copy, primary_label, primary_url, secondary_label, secondary_url = NEXT[page]
+        next_step = f'''<section class="next-step" aria-labelledby="next-step-title">
+  <div class="wrap next-step-inner">
+    <div>
+      <div class="kicker">{kicker}</div>
+      <h2 id="next-step-title">{title}</h2>
+      <p>{copy}</p>
+    </div>
+    <div class="actions">
+      <a class="btn btn-gold" href="{primary_url}">{primary_label}<span aria-hidden="true"> →</span></a>
+      <a class="text-link text-link-light" href="{secondary_url}">{secondary_label}<span aria-hidden="true"> →</span></a>
+    </div>
+  </div>
+</section>
+'''
+        html = header + render_body(page) + next_step + FOOT
         (ROOT / page).write_text(html, encoding="utf-8")
         print("built", page)
 

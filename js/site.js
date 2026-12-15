@@ -40,10 +40,29 @@
   document.querySelectorAll('[data-copy]').forEach(button => {
     const originalLabel = button.textContent;
     let resetTimer;
+    button.setAttribute('aria-live', 'polite');
+
+    const fallbackCopy = text => {
+      const field = document.createElement('textarea');
+      field.value = text;
+      field.setAttribute('readonly', '');
+      field.style.position = 'fixed';
+      field.style.opacity = '0';
+      document.body.appendChild(field);
+      field.select();
+      const copied = document.execCommand('copy');
+      field.remove();
+      if (!copied) throw new Error('Copy command was unavailable');
+    };
+
     button.addEventListener('click', async () => {
       window.clearTimeout(resetTimer);
       try {
-        await navigator.clipboard.writeText(button.dataset.copy);
+        try {
+          await navigator.clipboard.writeText(button.dataset.copy);
+        } catch {
+          fallbackCopy(button.dataset.copy);
+        }
         button.textContent = 'Copied';
         button.classList.add('copied');
       } catch {
